@@ -22,3 +22,5 @@ pip install -r requirements.txt
 
 # 2. Launch the v3.0 Dashboard
 streamlit run app.py
+## 📂 Sample Dataset
+A ready-to-use `sample_vendors.csv` file is included in this repository to test the **Upload Custom CSV** mode (including an intentional validation-error record `VND-206` to demonstrate Pydantic v2 schema governance).

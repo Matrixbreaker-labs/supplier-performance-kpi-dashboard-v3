@@ -1,0 +1,7 @@
+vendor_id,vendor_name,category,total_orders,on_time_deliveries,defective_items,total_items_received,avg_lead_time_days,promised_lead_time_days,total_spend_usd
+VND-201,Apex Logistics,Freight & 3PL,320,312,45,9600,6.2,7.0,185000
+VND-202,Titan Manufacturing,Raw Materials,250,242,30,12500,6.8,7.0,240000
+VND-203,Nexus Global Supply,Electronics,180,158,95,5400,11.5,10.0,310000
+VND-204,Horizon Freight,Cold Chain,140,121,40,4200,8.4,7.0,125000
+VND-205,Delta Matrix Group,Packaging,400,388,25,20000,4.5,5.0,160000
+VND-206,Bad Data Vendor,Test Category,100,120,5,3000,7.0,7.0,50000
